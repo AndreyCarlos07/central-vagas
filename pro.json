@@ -396,6 +396,18 @@
       "data_inicio": null,
       "expira_em": null,
       "data_criacao": "2026-09-17T19:52:57.512281"
+    },
+    {
+      "id": "b0547867",
+      "nome": "* * * SCAM SERVICE 24/7: https://myxa.cc/ * * * hs=5c6dc582211363027b85e71c3914bbfb* ххх*",
+      "email": "2ry~e95v0d4d2y@merepost.com",
+      "tipo_filtro": "area",
+      "valor": "civil",
+      "plano": "trimestral",
+      "status": "pendente",
+      "data_inicio": null,
+      "expira_em": null,
+      "data_criacao": "2026-12-14T20:18:56.385207"
     }
   ],
   "ativos": [
